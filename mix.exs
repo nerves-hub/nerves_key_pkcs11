@@ -8,7 +8,7 @@ defmodule NervesKey.PKCS11.MixProject do
     [
       app: :nerves_key_pkcs11,
       version: @version,
-      elixir: "~> 1.15",
+      elixir: "~> 1.17",
       description: description(),
       package: package(),
       source_url: @source_url,
